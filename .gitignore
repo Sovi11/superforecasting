@@ -1,0 +1,5 @@
+# downloaded datasets (contribution_poc.py fetches these on first run)
+analysis/data/
+__pycache__/
+*.pyc
+.DS_Store
