@@ -72,7 +72,7 @@ Cost drivers: panel API calls (one-off) and about ten 8B GRPO runs at $50 to $15
 - Idea: an adversary model generates bundles of logically linked questions from a seed question (negation, conjunction, conditional, nested deadlines, mutually exclusive outcomes). The trainee prices the bundle. A linear program computes the maximum guaranteed profit (Paleka's arbitrage metric), which becomes a penalty. The adversary is rewarded by the profit it finds, so it learns to hunt the trainee's incoherence: self-play.
 - Why it matters: it is verifiable without waiting for the world to resolve anything, so it scales to unlimited questions and to long horizons (2030 and beyond) where outcome rewards do not exist. It must be paired with an outcome reward, since "50% for everything" is perfectly coherent.
 
-## Extension B: the product is a market, not a model
+## Extension B: combine the models through a market instead of an average
 
 - Serve the population of specialists through an internal combinatorial market (LMSR over a driver graph, in the style of graphical-model market makers). Each model trades; the price is the forecast; P&L is the live contribution score, which feeds back into training data.
 - Same goal as FutureSearch's world model (reconcile related questions), but with prices instead of a reconciliation pass, and with model P&L as an automatically learned, per-domain track record.
@@ -92,4 +92,4 @@ Cost drivers: panel API calls (one-off) and about ten 8B GRPO runs at $50 to $15
 
 ## Decision
 
-Do the MVP. It is a two-arm ablation with a clear falsifier, costs under $3k, reuses open data, and produces a publishable result and a live tournament entry either way. If H1 and H2 hold, the population-plus-market version (Extensions A and B) is a real company thesis: sell the aggregate, and train the members to disagree correctly.
+Do the MVP. It is a two-arm ablation with a clear falsifier, costs under $3k, reuses open data, and produces a publishable result and a live tournament entry either way. If H1 and H2 hold, the natural follow-up is the population-plus-market version (Extensions A and B): a group of models trained to disagree with each other only when they're right.

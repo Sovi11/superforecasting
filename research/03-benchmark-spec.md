@@ -83,12 +83,12 @@ A leaderboard where a submission is scored by its marginal value to a **publishe
 
 Start at 1, publish the human result, then do 3 for the model leaderboard.
 
-## Why this is worth owning
+## Why this seems worth doing
 
 - It is the leaderboard that matches how forecasts are actually consumed (aggregated), and it is the only one whose ranking you cannot infer from existing leaderboards.
 - It creates a reason to build *complementary* models rather than one more model that agrees with the consensus — which is exactly the training objective in [02-proposal.md](02-proposal.md). Benchmark and training method are the same idea from two ends.
 - It is cheap. The v1 result already exists (above) and cost nothing but public data.
-- It has a natural headline: **"half of a superforecaster panel makes the panel worse."**
+- The first result is easy to state and easy to check: **about half of a superforecaster panel makes the panel worse.**
 
 ## Risks
 

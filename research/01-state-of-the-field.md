@@ -125,7 +125,7 @@ Reading: the market prices *venues* and *simulated audiences* richly, and *forec
 - **Bench to the Future**: frozen 15M-document corpus, run by FutureSearch.
 - Implication: a contribution-based analysis of *humans* is free today; for *models* you either need a Metaculus token or you run your own panel.
 
-## 9. Open problems worth owning
+## 9. Open problems
 
 1. Training objectives are absolute proper scores, while value is marginal contribution to an aggregate (see proposal).
 2. Coherence as a label-free reward at scale.
